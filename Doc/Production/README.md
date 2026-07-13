@@ -1,6 +1,6 @@
 # Production — 项目管理
 
-**Owner:** 大威 📋
+**Owner:** PPZ 📋
 
 负责内容：
 - 排期规划

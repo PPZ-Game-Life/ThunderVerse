@@ -12,7 +12,7 @@
 | `ArtDesign/` | 视觉规范、UI资产、平台素材 | **luna** |
 | `AudioDesign/` | 音频规范、音效/BGM策略 | 待认领 |
 | `QA/` | 设备矩阵、兼容性、性能记录 | 待认领 |
-| `Production/` | 排期、需求边界、版本checklist、风险追踪 | **大威** |
+| `Production/` | 排期、需求边界、版本checklist、风险追踪 | **PPZ** |
 | `_Templates/` | 文档模板（PRD、技术方案、视觉评审等） | — |
 
 ## 协作规则
